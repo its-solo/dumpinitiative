@@ -27,7 +27,7 @@ This provides efficient storage while preserving the original directory structur
 
 [OpenArcadeLoader](https://arcadeloader.com) supports SquashFS images and is designed to work with this collection.
 
-Other loaders and launchers can also use these dumps, but they will need to implement SquashFS support themselves. The images are supplied in their intended format and will not be modified or repackaged to accommodate individual launcher requirements.
+Other loaders and launchers can also use these dumps, but they will need to implement support for the dumps themselves. The images are supplied in their intended format and will not be modified or repackaged to accommodate individual launcher requirements.
 
 **Related projects:**
 - [OpenArcadeLoader Website](https://arcadeloader.com)
@@ -72,3 +72,5 @@ Additional versions and titles will be added over time. The aim is to index and 
 **Free for everyone. No paid access. No artificial restrictions.**
 
 *Preserve the original. Leave the modifications out.*
+
+*We do not distribute copyrighted material, nor do we know where to find it.*
