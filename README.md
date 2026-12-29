@@ -9,6 +9,7 @@ All titles are packaged as read-only SquashFS images using Zstandard compression
 OpenArcadeLoader supports SquashFS images and is designed to work with this collection. Other loaders and launchers can also use the dumps, but they will need to implement SquashFS support themselves. The images are supplied in their intended format, they are not modified or repackaged to accommodate individual launcher requirements.
 
 https://arcadeloader.com
+https://github.com/openarcadeloader/openarcadeloader
 
 Dump Initiative aims to maintain a consistent and clean preservation standard as the collection grows. The priority is to keep the original material intact and avoid introducing changes that were not part of the source dump.
 
