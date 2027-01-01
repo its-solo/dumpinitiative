@@ -8,7 +8,7 @@ Dump Initiative is a preservation-focused arcade collection dedicated to keeping
 
 The goal is to preserve games exactly as they were originally supplied.
 
-No patches, cracks, modifications, injected files or unnecessary third-party additions. Original game files remain intact, without silently changing their contents or repackaging them into modified releases.
+No patches, cracks, modifications, injected files or unnecessary third-party additions. Original game files remain intact, without silently changing their contents or repackaging them into modified releases. Decrypted exe is an exception to this.
 
 The intention is simple: preserve the source material, not improve, modify or customise it.
 
@@ -24,6 +24,8 @@ All titles are packaged as read-only **SquashFS** images using:
 This provides efficient storage while preserving the original directory structure and file contents, accessible without extracting the entire image.
 
 ## Compatibility
+
+Anyone who has a loader can be added here, but then make sure you support the games of this project.
 
 [OpenArcadeLoader](https://arcadeloader.com) supports SquashFS images and work out of the box usually.
 
