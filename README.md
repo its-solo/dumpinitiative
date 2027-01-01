@@ -67,7 +67,7 @@ Additional versions and titles will be added over time. The aim is to index and 
 
 ---
 
-**Free for everyone. No paid access. No artificial restrictions.**
+**Free for everyone.**
 
 *Preserve the original. Leave the modifications out.*
 
