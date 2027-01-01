@@ -29,11 +29,7 @@ Anyone who has a loader can be added here, but then make sure you support the ga
 
 [OpenArcadeLoader](https://arcadeloader.com) supports SquashFS images and work out of the box usually.
 
-Other loaders and launchers can also use these dumps by unpacking so it does not lock you into any loader, but they will need to implement support for the dumps themselves. The images are supplied in their intended format and will not be modified or repackaged to accommodate individual launcher requirements.
-
-**Related projects:**
-- [OpenArcadeLoader Website](https://arcadeloader.com)
-- [OpenArcadeLoader GitHub](https://github.com/openarcadeloader/openarcadeloader)
+Other loaders and launchers can also use these dumps by unpacking so it does not lock you into any loader, but they will need to implement support for the dumps themselves if they don't already support the existing. The images are supplied in their intended format and will not be modified or repackaged to accommodate individual launcher requirements.
 
 ## Collection
 
