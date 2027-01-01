@@ -2,15 +2,13 @@
 
 **Archived · Clean · No Modifications**
 
-Dump Initiative is a preservation-focused arcade collection dedicated to keeping original game dumps as clean, complete, and unaltered as possible. Keep your patches, cracks and grubby hands away from the original files.
+Dump Initiative is a preservation-focused arcade collection dedicated to keeping original game dumps as clean, complete, and unaltered as possible. Keep your patches, cracks, and grubby hands away from the original files.
 
 ## Preservation Standard
 
-The goal is to preserve games exactly as they were originally supplied.
+The goal is to preserve games exactly as they were originally supplied: no patches, cracks, modifications, injected files, or unnecessary third-party additions. Original game files remain intact without silently changing their contents or repackaging them into modified releases. Decrypted executables are the one exception to this rule.
 
-No patches, cracks, modifications, injected files or unnecessary third-party additions. Original game files remain intact, without silently changing their contents or repackaging them into modified releases. Decrypted exe is an exception to this.
-
-The intention is simple: preserve the source material as much as possible, not improve, modify or customise it. That should be done by the loader instead! The dumps contains a .loaderfile (which is a textfile) this is a pointer towards the exe files within the dumps so that your pgoram easily can find and launch the exe.
+The intention is simple: preserve the source material rather than improve, modify, or customize it. That belongs in the loader. Each dump includes a .loaderfile (a plain text file) pointing to the executable inside so your program can easily locate and launch it.
 
 ## Image Format
 
@@ -25,11 +23,11 @@ This provides efficient storage while preserving the original directory structur
 
 ## Compatibility
 
-Anyone who has a loader/emulator etc can be added here, but then make sure you support the games of this project. We do not exclude anyone!
+Any loader or emulator can be listed here as long as it supports the project's dumps—we do not exclude anyone.
 
 [OpenArcadeLoader](https://arcadeloader.com) supports SquashFS images and work out of the box usually.
 
-Other loaders and launchers can also use these dumps by unpacking so it does not lock you into any loader, but they will need to implement support for the dumps themselves if they don't already support the existing. The images are supplied in their intended format and will not be modified or repackaged to accommodate individual launcher requirements.
+OpenArcadeLoader supports SquashFS images and usually works out of the box. Other loaders and launchers can use these dumps by unpacking them, so you aren't locked into a single loader. Images are supplied as intended and will not be modified or repackaged to accommodate individual launcher requirements.
 
 ## Collection
 
