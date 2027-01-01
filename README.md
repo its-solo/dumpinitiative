@@ -10,7 +10,7 @@ The goal is to preserve games exactly as they were originally supplied.
 
 No patches, cracks, modifications, injected files or unnecessary third-party additions. Original game files remain intact, without silently changing their contents or repackaging them into modified releases. Decrypted exe is an exception to this.
 
-The intention is simple: preserve the source material, not improve, modify or customise it.
+The intention is simple: preserve the source material as much as possible, not improve, modify or customise it. That should be done by the loader instead! The dumps contains a .loaderfile (which is a textfile) this is a pointer towards the exe files within the dumps so that your pgoram easily can find and launch the exe.
 
 ## Image Format
 
