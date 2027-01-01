@@ -25,7 +25,7 @@ This provides efficient storage while preserving the original directory structur
 
 ## Compatibility
 
-Anyone who has a loader can be added here, but then make sure you support the games of this project.
+Anyone who has a loader/emulator etc can be added here, but then make sure you support the games of this project. We do not exclude anyone!
 
 [OpenArcadeLoader](https://arcadeloader.com) supports SquashFS images and work out of the box usually.
 
